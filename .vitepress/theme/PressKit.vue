@@ -17,12 +17,17 @@ const documents = ['invoice-pl', 'annex-pl', 'contract-en']
       <div>
         <div class="downloads">
           <a class="button" :href="`/press/kavka-${locale}.zip`" download>{{ copy.download }} (ZIP)</a>
+          <a :href="`${folder}/kavka.txt`" download>{{ copy.text }} (TXT)</a>
           <a :href="`${folder}/kavka.pdf`">{{ copy.sheet }} (PDF)</a>
         </div>
         <p>{{ copy.contents }}</p>
       </div>
     </div>
     <p><strong>{{ copy.contact }}:</strong> <a href="mailto:me@justsomebody.dev">me@justsomebody.dev</a></p>
+    <a class="feature" :href="`${folder}/kavka.png`" download>
+      <img :src="`${folder}/kavka.png`" width="1600" height="900" alt="">
+      {{ copy.feature }} · 1600 × 900 · PNG
+    </a>
     <h2>{{ copy.about }}</h2>
     <p>{{ copy.body }}</p>
     <dl>
@@ -39,15 +44,22 @@ const documents = ['invoice-pl', 'annex-pl', 'contract-en']
         {{ caption }} · PNG
       </a>
     </div>
-    <a :href="`${folder}/kavka.mp4`" download>{{ copy.video }} (MP4, 19 s)</a>
+    <div class="film">
+      <video controls playsinline preload="none" :poster="`${folder}/iphone-contract.png`"
+        :aria-label="copy.video" :src="`${folder}/kavka.mp4`"></video>
+      <div>
+        <h3>{{ copy.demoTitle }}</h3>
+        <p>{{ copy.demo }}</p>
+        <a :href="`${folder}/kavka.mp4`" download>{{ copy.video }} (MP4, 19 s)</a>
+      </div>
+    </div>
     <h2>{{ copy.art }}</h2>
     <div class="downloads icons">
       <a href="/press/kavka-ios.png" download><img src="/press/kavka-ios.png" alt="" width="56" height="56">iOS (PNG)</a>
       <a href="/press/kavka-mac.png" download><img src="/press/kavka-mac.png" alt="" width="56" height="56">macOS (PNG)</a>
       <a href="/media/kavka.svg" download><img src="/media/kavka.svg" alt="" width="56" height="51">{{ copy.logo }} (SVG)</a>
     </div>
-    <h2>{{ copy.demoTitle }}</h2>
-    <p>{{ copy.demo }}</p>
+    <h2>{{ copy.samples }}</h2>
     <p>{{ copy.demoNote }}</p>
     <div class="downloads">
       <a v-for="(file, i) in documents" :key="file" :href="`/press/${file}.pdf`">{{ copy.documents[i] }} · PDF</a>
@@ -86,6 +98,11 @@ dl div {
 }
 dt { font-weight: 700; }
 dd { margin: 0; }
+.feature { display: block; font-size: .9rem; font-weight: 650; }
+.feature img { display: block; width: 100%; height: auto; margin-bottom: .6rem; border-radius: 1rem; }
+.film { display: grid; grid-template-columns: 24% 1fr; gap: 1.5rem; align-items: center; margin-top: 2rem; }
+.film video { width: 100%; aspect-ratio: 886/1920; border-radius: 1rem; background: var(--ink); }
+.film h3 { margin-top: 0; }
 .gallery {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -98,14 +115,18 @@ dd { margin: 0; }
 .gallery a:nth-child(n+5) { grid-column: span 4; }
 .gallery img {
   width: 100%;
-  aspect-ratio: 1206/2622;
+  aspect-ratio: 976/2124;
   object-fit: contain;
-  background: var(--white);
+  background: var(--lilac);
+  box-sizing: border-box;
+  padding: .5rem;
   border-radius: .7rem;
   margin-bottom: .45rem;
 }
 .gallery a:nth-child(n+5) img { aspect-ratio: 4/3; }
 @media (max-width: 39rem) {
+  .film { grid-template-columns: 1fr; gap: 1rem; }
+  .film video { width: min(60%, 14rem); justify-self: center; }
   .bundle, dl div { grid-template-columns: 1fr; }
   .bundle > img { display: none; }
   .gallery a { grid-column: span 6; }

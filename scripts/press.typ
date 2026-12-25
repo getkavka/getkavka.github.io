@@ -37,9 +37,13 @@
   #parbreak()
   #copy.demoNote
 ]
-#v(9pt)
-#grid(columns: (1fr, 1fr, 1fr), gutter: 9pt,
-  ..("ipad-calendar", "mac-insights", "mac-household").map(name => [
-    #link(url)[#image("../src/public/press/" + lang + "/" + name + ".png", width: 100%, height: 115pt, fit: "contain")]
-    #align(center)[#text(size: 9pt, copy.captions.at(name))]
-  ]))
+#v(10pt)
+#grid(columns: (1fr, 1fr), gutter: 15pt, align: horizon,
+  link(url)[#image("../src/public/press/" + lang + "/kavka.png", width: 100%)],
+  [
+    #text(font: "Georgia", size: 14pt, weight: "bold", copy.media)
+    #parbreak()
+    #copy.credit
+    #parbreak()
+    #link(url)[#copy.links]
+  ])

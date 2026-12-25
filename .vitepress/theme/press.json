@@ -6,9 +6,12 @@
     "download": "Download press kit",
     "sheet": "Fact sheet",
     "contact": "Press contact",
-    "contents": "Includes seven screenshots, app icons, the Kavka logo, a silent 19-second video, a fact sheet, editable copy and three fictional documents.",
+    "contents": "The ZIP includes a lead image, seven screenshots, a silent video, artwork, a fact sheet, editable copy and sample documents.",
+    "feature": "Download the lead image",
+    "text": "Press copy",
+    "samples": "Sample documents",
     "about": "About Kavka",
-    "body": "A broadband bill can include a setup fee, a discounted monthly rate and a higher price that starts months later. Kavka lets people enter each rate and its start date, or review terms suggested from a PDF or scan. They can check the original pages before saving, see upcoming charges in the payment calendar and set a reminder for the notice deadline. Kavka doesn’t pay bills or cancel subscriptions.",
+    "body": "The first broadband bill includes a setup fee. The promotional rate ends in May, and the price goes up again in August. Kavka tracks each change separately. Enter the dates and amounts by hand or check suggestions against the original PDF or scan. The payment calendar shows upcoming charges, and reminders flag the last day to give notice. Kavka doesn’t pay bills or cancel subscriptions.",
     "facts": [
       [
         "Price",
@@ -29,7 +32,7 @@
     ],
     "demoTitle": "One bill, three monthly rates",
     "demo": "Open the fictional Polish invoice and add the annex. The first bill is 73.80 zł, but 24.60 zł is a one-time activation fee. The monthly rate starts at 49.20 zł, rises to 61.50 zł on May 1, 2027 and reaches 86.10 zł on August 1. The deadline for giving notice is January 1, 2028.",
-    "demoNote": "Kavka can read these clearly stated Polish terms on the device without Apple Intelligence. Compare the suggested amounts and dates with the source pages before saving. The English agreement describes the same example.",
+    "demoNote": "Import the Polish invoice and annex together. Kavka can read the terms on the device without Apple Intelligence. Check the suggested rates and dates against the originals. The English agreement covers the same example.",
     "documents": [
       "Invoice (Polish)",
       "Annex (Polish)",
@@ -58,9 +61,12 @@
     "download": "Pobierz pakiet prasowy",
     "sheet": "Karta aplikacji",
     "contact": "Kontakt dla mediów",
-    "contents": "W pakiecie znajdziesz siedem zrzutów ekranu, ikony aplikacji, logo Kavki, 19-sekundowy film bez dźwięku, kartę aplikacji, tekst do edycji i trzy fikcyjne dokumenty.",
+    "contents": "W pliku ZIP znajdziesz grafikę do artykułu, siedem zrzutów ekranu, film bez dźwięku, ikony, logo, kartę aplikacji, tekst do edycji i przykładowe dokumenty.",
+    "feature": "Pobierz grafikę do artykułu",
+    "text": "Tekst dla mediów",
+    "samples": "Przykładowe dokumenty",
     "about": "O Kavce",
-    "body": "Na pierwszej fakturze za internet widnieją opłata za aktywację i promocyjna stawka abonamentu. Dopiero z aneksu wynika, ile trzeba będzie płacić za kilka miesięcy. W Kavce można wpisać stawki i daty ich wejścia w życie albo sprawdzić dane odczytane z pliku PDF lub skanu. Przed zapisem można porównać je z oryginałem, a potem zajrzeć do kalendarza płatności i ustawić przypomnienie o terminie wypowiedzenia. Kavka nie opłaca rachunków ani nie anuluje subskrypcji.",
+    "body": "Pierwsza faktura za internet obejmuje opłatę za aktywację. W maju kończy się promocja, a w sierpniu abonament znów drożeje. W Kavce każdą stawkę i datę jej zmiany można wpisać ręcznie albo sprawdzić, co aplikacja odczytała z pliku PDF lub skanu. Kalendarz pokazuje nadchodzące płatności, a przypomnienie pomaga zdążyć z wypowiedzeniem. Kavka nie opłaca rachunków ani nie anuluje subskrypcji.",
     "facts": [
       [
         "Cena",
@@ -81,7 +87,7 @@
     ],
     "demoTitle": "Jeden rachunek, trzy stawki abonamentu",
     "demo": "Otwórz przykładową fakturę i dodaj aneks. Pierwszy rachunek wynosi 73,80 zł, ale 24,60 zł to jednorazowa opłata za aktywację. Abonament początkowo kosztuje 49,20 zł miesięcznie. Od 1 maja 2027 r. stawka rośnie do 61,50 zł, a od 1 sierpnia do 86,10 zł. Termin złożenia wypowiedzenia upływa 1 stycznia 2028 r.",
-    "demoNote": "Kavka potrafi odczytać te warunki z polskich dokumentów na urządzeniu, bez Apple Intelligence. Przed zapisem porównaj proponowane kwoty i daty z oryginałem. Umowa po angielsku opisuje ten sam przykład.",
+    "demoNote": "Zaimportuj razem fakturę i aneks. Kavka odczytuje te warunki na urządzeniu, bez Apple Intelligence. Porównaj proponowane stawki i daty z oryginałami. Umowa po angielsku opisuje ten sam przykład.",
     "documents": [
       "Faktura (PL)",
       "Aneks (PL)",
@@ -100,7 +106,7 @@
     },
     "art": "Ikony aplikacji i logo",
     "logo": "Logo Kavki",
-    "credit": "Na zrzutach ekranu i w filmie widać fikcyjne dane. Proponowany podpis: Źródło: Kavka.",
+    "credit": "Zrzuty ekranu i film przedstawiają fikcyjne dane. Materiały można podpisać „Źródło: Kavka”.",
     "links": "Strona i materiały prasowe"
   }
 }

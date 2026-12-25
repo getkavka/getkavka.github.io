@@ -1,6 +1,7 @@
 node_modules/
 /docs/
 /src/public/press/kavka-*.zip
+/src/public/press/*/kavka.txt
 .vitepress/cache/
 .vitepress/dist/
 .DS_Store
