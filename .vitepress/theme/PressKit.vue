@@ -53,7 +53,7 @@ const artwork = computed(() => [
         <h2 id="film-title">{{ copy.filmTitle }}</h2>
         <p id="film-summary">{{ copy.film }}</p>
         <a class="movie" :href="`${folder}/kavka.mp4`" download>{{ copy.video }}</a>
-        <small>MP4 · 1920 × 1080 · 20 s</small>
+        <small>MP4 · 4K UHD · 3840 × 2160 · 60 fps · 20 s</small>
       </div>
     </section>
     <section>
