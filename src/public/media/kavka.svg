@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 27 221 202">
+  <defs>
+    <linearGradient id="sky" x1=".2" y1="0" x2=".7" y2="1">
+      <stop stop-color="#ffe38a"/><stop offset=".52" stop-color="#ffbe43"/><stop offset="1" stop-color="#fa8b23"/>
+    </linearGradient>
+    <linearGradient id="ink" x1=".15" y1="0" x2=".55" y2=".95">
+      <stop stop-color="#48406d"/><stop offset=".6" stop-color="#241e40"/><stop offset="1" stop-color="#17142b"/>
+    </linearGradient>
+    <linearGradient id="nape" x1=".25" y1="0" x2=".67" y2="1">
+      <stop stop-color="#d7cff5"/><stop offset=".5" stop-color="#9c8ed1"/><stop offset="1" stop-color="#7161aa"/>
+    </linearGradient>
+    <linearGradient id="wing" x1=".2" y1=".15" x2=".55" y2="1">
+      <stop stop-color="#645590"/><stop offset="1" stop-color="#312952"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(-5 -3) scale(1.055)">
+  <path fill="#ac4f17" opacity=".24" d="M26 207Q55 181 57 112L183 100Q184 244 26 207Z"/>
+  <path fill="url(#ink)" d="M25 201C51 165 49 142 54 105C60 60 88 34 128 34C158 34 181 54 187 86L223 112L176 122C171 148 161 182 128 199C96 215 54 211 25 201Z"/>
+  <path fill="url(#nape)" d="M43 170C52 144 49 111 59 87C70 59 91 45 116 41C91 51 82 75 90 98C98 121 122 135 151 133C136 145 115 148 94 141L102 151Q85 151 73 152Z"/>
+  <path fill="url(#wing)" d="M25 201C43 175 50 146 77 142C95 139 110 150 122 168C94 160 79 183 57 194Q77 189 90 187Q61 206 25 201Z"/>
+  <path fill="#201b38" d="M25 201Q56 201 87 181Q73 197 51 202Z"/>
+  <circle cx="144" cy="86" r="22" fill="#16142a"/>
+  <circle cx="144" cy="84" r="20" fill="#fff9e6"/>
+  <circle cx="149" cy="85" r="12" fill="#17142b"/>
+  <circle cx="153" cy="80" r="3.5" fill="white"/>
+  <path fill="#17142b" d="M165 103L221 112L175 124Q166 119 165 103Z"/>
+  <path fill="#393254" d="M168 104L186 85Q211 97 226 113Z"/>
+  <path fill="#65597e" d="M186 85Q210 96 226 113L197 98Z"/>
+  </g>
+</svg>

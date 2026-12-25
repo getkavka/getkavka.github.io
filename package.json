@@ -1,0 +1,19 @@
+{
+  "name": "kavka-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview",
+    "check:links": "python3 scripts/check-links.py"
+  },
+  "devDependencies": {
+    "vitepress": "1.6.4",
+    "vue": "3.5.48"
+  }
+}
