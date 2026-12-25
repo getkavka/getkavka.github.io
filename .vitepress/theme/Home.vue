@@ -5,6 +5,7 @@ import { product } from './product'
 
 const props = defineProps<{ locale: keyof typeof product }>()
 const copy = computed(() => product[props.locale])
+const store = computed(() => props.locale === 'pl' ? import.meta.env.VITE_STORE_PL : import.meta.env.VITE_STORE_EN)
 const phoneFeatures = ['contract', 'household'] as const
 const picture = (name: string) => withBase(`/media/${props.locale}-${name}.webp`)
 const route = (page: string) => withBase(`/${props.locale === 'pl' ? 'pl/' : ''}${page}.html`)
@@ -18,8 +19,9 @@ const route = (page: string) => withBase(`/${props.locale === 'pl' ? 'pl/' : ''}
         <h1 id="hero-title">{{ copy.headline }}</h1>
         <p class="intro">{{ copy.intro }}</p>
         <div class="hero-actions">
-          <a class="button" href="#features">{{ copy.explore }} <span aria-hidden="true">↓</span></a>
-          <a :href="route('faq')">{{ copy.faq }}</a>
+          <a v-if="store" class="button" :href="store">{{ copy.download }} <span aria-hidden="true">↗</span></a>
+          <a :class="{ button: !store }" href="#features">{{ copy.explore }} <span aria-hidden="true">↓</span></a>
+          <a v-if="!store" :href="route('faq')">{{ copy.faq }}</a>
         </div>
         <p class="platforms">{{ copy.platforms }}</p>
       </div>

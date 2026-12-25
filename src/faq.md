@@ -4,9 +4,9 @@ description: What Kavka tracks, which Apple devices it supports, and how sharing
 
 # Frequently asked questions
 
-## Is Kavka available yet?
+## Do I need a subscription to use Kavka?
 
-Kavka has not been released on the App Store. It is built for iPhone, iPad and Mac, with a companion app for a paired Apple Watch.
+No. You pay once for Kavka on iPhone, iPad and Mac. The purchase includes the companion app for a paired Apple Watch. You don’t need a Kavka account or a bank connection.
 
 ## Does Kavka find or cancel subscriptions for me?
 

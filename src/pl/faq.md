@@ -4,9 +4,9 @@ description: Jakie urządzenia obsługuje Kavka i jak działają subskrypcje, ud
 
 # Najczęstsze pytania
 
-## Czy Kavka jest już dostępna?
+## Czy za Kavkę trzeba płacić co miesiąc?
 
-Kavka nie jest jeszcze dostępna w App Store. Powstała na iPhone’a, iPada i Maca. Ma też aplikację towarzyszącą na zegarek Apple Watch połączony w parę z iPhonem.
+Nie. Płacisz raz i możesz korzystać z Kavki na iPhonie, iPadzie i Macu. W cenie jest też aplikacja na Apple Watch połączony w parę z iPhonem. Nie musisz zakładać konta w Kavce ani łączyć jej z bankiem.
 
 ## Czy Kavka samodzielnie znajdzie lub anuluje moje subskrypcje?
 
