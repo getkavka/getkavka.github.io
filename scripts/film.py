@@ -6,7 +6,7 @@ from https://developer.apple.com/design/resources/#product-bezels and --output D
 from argparse import ArgumentParser
 from io import BytesIO
 from pathlib import Path
-from subprocess import check_output, run
+from subprocess import PIPE, Popen, check_output
 from tempfile import TemporaryDirectory
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
@@ -125,6 +125,20 @@ def end_card(lang):
     return card
 
 
+def progress_frames():
+    # Animate only the small strip below the captions, not the 4K scene.
+    strip = Image.new('RGB', (972, 16), '#f9f5eb')
+    draw = ImageDraw.Draw(strip)
+    for left in range(0, strip.width, 252):
+        draw.rounded_rectangle((left, 0, left+215, 15), 8, '#dcd6cf')
+    frames = FPS * 9 // 2
+    for left in range(0, strip.width, 252):
+        for n in range(1, frames+1):
+            width = max(16, round(216*n/frames))
+            draw.rounded_rectangle((left, 0, left+width-1, 15), 8, INK)
+            yield strip.tobytes()
+
+
 def render(lang, bezels, output):
     folder = PUBLIC / 'press' / lang
     target = output / f'Kavka-{lang}-4K60.mp4' if output else folder / 'kavka.mp4'
@@ -135,19 +149,27 @@ def render(lang, bezels, output):
             scene(folder, spec, bezels).save(work / f'{i}.png')
         end_card(lang).save(work / '4.png')
         # Four 4.5-second shots and a two-second sign-off. Only the captions
-        # and elapsed-time rule move; the product images stay fixed throughout.
+        # and four progress segments move; product images stay fixed.
         graph = (
             f'[0:v]format=yuv420p,fps={FPS},split[base][type];'
             '[type]crop=1632:1080:0:550[caption];'
             "[base]drawbox=x=0:y=550:w=1632:h=1080:c=0xf9f5eb:t=fill:enable='lt(t,18)'[paper];"
             "[paper][caption]overlay=x=0:y='550+110*pow(max(0,1-mod(t,4.5)/0.55),3)':enable='lt(t,18)'[shot];"
-            f'color=0x241e40:s=1080x14:r={FPS}[ink];'
-            "[shot][ink]overlay=x='-1080+1080*mod(t,4.5)/4.5':y=1880:enable='lt(t,18)'[out]"
+            '[shot][1:v]overlay=x=224:y=1878:eof_action=pass[out]'
         )
-        run(['ffmpeg', '-loglevel', 'error', '-framerate', '2/9', '-i', work / '%d.png',
-             '-filter_complex', graph, '-map', '[out]', '-frames:v', str(20*FPS), '-an',
-             '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', '-pix_fmt', 'yuv420p',
-             '-movflags', '+faststart', work / 'film.mp4'], check=True)
+        command = [
+            'ffmpeg', '-loglevel', 'error', '-framerate', '2/9', '-i', work / '%d.png',
+            '-f', 'rawvideo', '-pixel_format', 'rgb24', '-video_size', '972x16',
+            '-framerate', str(FPS), '-i', 'pipe:0', '-filter_complex', graph,
+            '-map', '[out]', '-frames:v', str(20*FPS), '-an', '-c:v', 'libx264',
+            '-preset', 'veryfast', '-crf', '16', '-pix_fmt', 'yuv420p',
+            '-movflags', '+faststart', work / 'film.mp4',
+        ]
+        with Popen(command, stdin=PIPE) as encoder:
+            for frame in progress_frames():
+                encoder.stdin.write(frame)
+        if encoder.returncode:
+            raise SystemExit(encoder.returncode)
         (work / 'film.mp4').replace(target)
 
 
