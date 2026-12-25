@@ -4,8 +4,11 @@
 #set page(width: 800pt, height: 450pt, margin: 0pt, fill: rgb("f9f5eb"))
 #place(top + left, dx: 360pt, dy: -170pt, circle(radius: 278pt, fill: rgb("ffce63")))
 #place(top + left, dx: -98pt, dy: 155pt, circle(radius: 246pt, fill: rgb("cfeae0")))
-#place(top + left, dx: 42pt, dy: 29pt, image("../src/public/media/kavka.svg", width: 52pt))
-#place(top + left, dx: 104pt, dy: 29pt, text(font: "Georgia", weight: "bold", size: 36pt, fill: rgb("241e40"), "Kavka"))
+#place(top + left, dx: 42pt, dy: 25pt, grid(
+  columns: (auto, auto), column-gutter: 10pt, align: horizon,
+  image("../src/public/media/kavka.svg", width: 52pt),
+  text(font: "Georgia", weight: "bold", size: 36pt, top-edge: "bounds", bottom-edge: "bounds", fill: rgb("241e40"), "Kavka"),
+))
 #let screen(name, x, y, w, radius) = {
   let img = image(base + name + ".png", width: w)
   for i in range(1, 7) {
