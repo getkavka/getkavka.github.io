@@ -42,7 +42,7 @@ function url(path: string, language = locale.value) {
       <p>{{ labels.missingDetail }}</p>
       <a :href="url('')">{{ labels.pages[''] }}</a>
     </article>
-    <Content v-else as="article" class="document" />
+    <Content v-else as="article" :class="suffix === 'press.html' ? 'press-page' : 'document'" />
   </main>
   <footer class="footer">
     <div class="wrap footer-inner">
