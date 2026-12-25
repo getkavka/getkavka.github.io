@@ -6,7 +6,7 @@ export const navigation = {
     brandLine: 'A little order for recurring bills.',
     missing: 'Page not found',
     missingDetail: 'This page may have moved. Start from the Kavka homepage or visit Support.',
-    pages: { '': 'Overview', 'faq.html': 'FAQ', 'support.html': 'Support', 'privacy.html': 'Privacy', 'accessibility.html': 'Accessibility', 'terms.html': 'Terms' },
+    pages: { '': 'Overview', 'faq.html': 'FAQ', 'support.html': 'Support', 'press.html': 'Press kit', 'privacy.html': 'Privacy', 'accessibility.html': 'Accessibility', 'terms.html': 'Terms' },
   },
   pl: {
     skip: 'Przejdź do treści',
@@ -15,7 +15,7 @@ export const navigation = {
     brandLine: 'Porządek w cyklicznych opłatach.',
     missing: 'Nie znaleziono strony',
     missingDetail: 'Ta strona mogła zmienić adres. Wróć na stronę główną Kavki lub przejdź do pomocy.',
-    pages: { '': 'O aplikacji', 'faq.html': 'FAQ', 'support.html': 'Pomoc', 'privacy.html': 'Prywatność', 'accessibility.html': 'Dostępność', 'terms.html': 'Warunki' },
+    pages: { '': 'O aplikacji', 'faq.html': 'FAQ', 'support.html': 'Pomoc', 'press.html': 'Dla mediów', 'privacy.html': 'Prywatność', 'accessibility.html': 'Dostępność', 'terms.html': 'Warunki' },
   },
 } as const
 

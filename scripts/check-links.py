@@ -6,7 +6,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 DIST = Path(__file__).resolve().parents[1] / 'docs'
 ORIGIN = 'https://getkavka.github.io'
 BASE = '/'
-PAGES = ('', 'privacy.html', 'support.html', 'faq.html', 'accessibility.html', 'terms.html')
+PAGES = ('', 'privacy.html', 'support.html', 'faq.html', 'accessibility.html', 'terms.html', 'press.html')
 
 
 class Document(HTMLParser):

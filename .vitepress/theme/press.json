@@ -1,0 +1,106 @@
+{
+  "en": {
+    "title": "Kavka press kit",
+    "name": "Kavka: Subscription Tracker",
+    "summary": "Kavka tracks recurring bills on iPhone, iPad and Mac. It shows when a promotional price ends, what the next bill will cost and when to give notice before a contract renews.",
+    "download": "Download press kit",
+    "sheet": "Fact sheet",
+    "contact": "Press contact",
+    "contents": "Includes seven screenshots, app icons, the Kavka logo, a silent 19-second video, a fact sheet, editable copy and three fictional documents.",
+    "about": "About Kavka",
+    "body": "A broadband bill can include a setup fee, a discounted monthly rate and a higher price that starts months later. Kavka lets people enter each rate and its start date, or review terms suggested from a PDF or scan. They can check the original pages before saving, see upcoming charges in the payment calendar and set a reminder for the notice deadline. Kavka doesn’t pay bills or cancel subscriptions.",
+    "facts": [
+      [
+        "Price",
+        "One-time purchase. US $9.99, UK £8.99, Poland 39.99 zł. Prices vary by storefront."
+      ],
+      [
+        "Devices",
+        "iOS 26, iPadOS 26 or macOS 26 and later. The companion app requires watchOS 26 or later and a paired iPhone."
+      ],
+      [
+        "Languages",
+        "English and Polish."
+      ],
+      [
+        "Privacy",
+        "The library stays on the device by default. Private iCloud sync is optional. No bank connection or Kavka account is required."
+      ]
+    ],
+    "demoTitle": "One bill, three monthly rates",
+    "demo": "Open the fictional Polish invoice and add the annex. The first bill is 73.80 zł, but 24.60 zł is a one-time activation fee. The monthly rate starts at 49.20 zł, rises to 61.50 zł on May 1, 2027 and reaches 86.10 zł on August 1. The deadline for giving notice is January 1, 2028.",
+    "demoNote": "Kavka can read these clearly stated Polish terms on the device without Apple Intelligence. Compare the suggested amounts and dates with the source pages before saving. The English agreement describes the same example.",
+    "documents": [
+      "Invoice (Polish)",
+      "Annex (Polish)",
+      "Agreement (English)"
+    ],
+    "media": "Screenshots and video",
+    "video": "Download the iPhone walkthrough",
+    "captions": {
+      "iphone-library": "iPhone · Subscriptions",
+      "iphone-contract": "iPhone · Contract review",
+      "iphone-deadline": "iPhone · Notice deadline",
+      "watch-renewals": "Apple Watch · Next payment",
+      "ipad-calendar": "iPad · Payment calendar",
+      "mac-insights": "Mac · Annual forecast",
+      "mac-household": "Mac · Shared list"
+    },
+    "art": "App icons and logo",
+    "logo": "Kavka logo",
+    "credit": "The screenshots and video use fictional data. Suggested credit: Kavka.",
+    "links": "Website and press materials"
+  },
+  "pl": {
+    "title": "Kavka dla mediów",
+    "name": "Kavka: subskrypcje",
+    "summary": "Kavka pomaga śledzić stałe opłaty na iPhonie, iPadzie i Macu. Pokazuje, kiedy kończy się promocja, ile wyniesie kolejny rachunek i do kiedy trzeba złożyć wypowiedzenie, żeby umowa się nie odnowiła.",
+    "download": "Pobierz pakiet prasowy",
+    "sheet": "Karta aplikacji",
+    "contact": "Kontakt dla mediów",
+    "contents": "W pakiecie znajdziesz siedem zrzutów ekranu, ikony aplikacji, logo Kavki, 19-sekundowy film bez dźwięku, kartę aplikacji, tekst do edycji i trzy fikcyjne dokumenty.",
+    "about": "O Kavce",
+    "body": "Na pierwszej fakturze za internet widnieją opłata za aktywację i promocyjna stawka abonamentu. Dopiero z aneksu wynika, ile trzeba będzie płacić za kilka miesięcy. W Kavce można wpisać stawki i daty ich wejścia w życie albo sprawdzić dane odczytane z pliku PDF lub skanu. Przed zapisem można porównać je z oryginałem, a potem zajrzeć do kalendarza płatności i ustawić przypomnienie o terminie wypowiedzenia. Kavka nie opłaca rachunków ani nie anuluje subskrypcji.",
+    "facts": [
+      [
+        "Cena",
+        "Zakup jednorazowy. Polska: 39,99 zł, USA: 9,99 USD, Wielka Brytania: 8,99 GBP. Cena zależy od kraju lub regionu."
+      ],
+      [
+        "Urządzenia",
+        "iOS 26, iPadOS 26 lub macOS 26 i nowsze wersje. Aplikacja na Apple Watch wymaga systemu watchOS 26 lub nowszego i zegarka połączonego w parę z iPhonem."
+      ],
+      [
+        "Języki",
+        "Polski i angielski."
+      ],
+      [
+        "Prywatność",
+        "Biblioteka domyślnie pozostaje na urządzeniu. Synchronizacja przez iCloud jest opcjonalna. Kavka nie wymaga osobnego konta ani połączenia z bankiem."
+      ]
+    ],
+    "demoTitle": "Jeden rachunek, trzy stawki abonamentu",
+    "demo": "Otwórz przykładową fakturę i dodaj aneks. Pierwszy rachunek wynosi 73,80 zł, ale 24,60 zł to jednorazowa opłata za aktywację. Abonament początkowo kosztuje 49,20 zł miesięcznie. Od 1 maja 2027 r. stawka rośnie do 61,50 zł, a od 1 sierpnia do 86,10 zł. Termin złożenia wypowiedzenia upływa 1 stycznia 2028 r.",
+    "demoNote": "Kavka potrafi odczytać te warunki z polskich dokumentów na urządzeniu, bez Apple Intelligence. Przed zapisem porównaj proponowane kwoty i daty z oryginałem. Umowa po angielsku opisuje ten sam przykład.",
+    "documents": [
+      "Faktura (PL)",
+      "Aneks (PL)",
+      "Umowa (EN)"
+    ],
+    "media": "Zrzuty ekranu i film",
+    "video": "Pobierz nagranie z iPhone’a",
+    "captions": {
+      "iphone-library": "iPhone · Subskrypcje",
+      "iphone-contract": "iPhone · Warunki umowy",
+      "iphone-deadline": "iPhone · Wypowiedzenie",
+      "watch-renewals": "Apple Watch · Kolejna opłata",
+      "ipad-calendar": "iPad · Kalendarz płatności",
+      "mac-insights": "Mac · Roczna prognoza",
+      "mac-household": "Mac · Wspólna lista"
+    },
+    "art": "Ikony aplikacji i logo",
+    "logo": "Logo Kavki",
+    "credit": "Na zrzutach ekranu i w filmie widać fikcyjne dane. Proponowany podpis: Źródło: Kavka.",
+    "links": "Strona i materiały prasowe"
+  }
+}

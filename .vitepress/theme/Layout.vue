@@ -51,7 +51,7 @@ function url(path: string, language = locale.value) {
         <p>{{ labels.brandLine }}</p>
       </div>
       <nav :aria-label="labels.footer">
-        <a v-for="item in [...legal, 'support.html'] as const" :key="item" :href="url(item)"
+        <a v-for="item in [...legal, 'support.html', 'press.html'] as const" :key="item" :href="url(item)"
           :aria-current="suffix === item ? 'page' : undefined">{{ labels.pages[item] }}</a>
       </nav>
     </div>

@@ -7,7 +7,9 @@
     "node": "24.x"
   },
   "scripts": {
+    "predev": "python3 scripts/press.py",
     "dev": "vitepress dev",
+    "prebuild": "python3 scripts/press.py",
     "build": "vitepress build",
     "preview": "vitepress preview",
     "check:links": "python3 scripts/check-links.py"
