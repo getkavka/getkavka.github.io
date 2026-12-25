@@ -1,6 +1,6 @@
 ---
 title: Press kit
-description: Download Kavka’s English press kit, app icons, screenshots, iPhone video and fact sheet. Includes fictional contracts for a hands-on review.
+description: Download Kavka’s English press kit with a one-page fact sheet, editable copy, screenshots, a short film, app icons and the logo.
 ---
 
 <script setup>

@@ -6,10 +6,9 @@
     "download": "Download press kit",
     "sheet": "Fact sheet",
     "contact": "Press contact",
-    "contents": "The ZIP includes a lead image, seven screenshots, a silent video, artwork, a fact sheet, editable copy and sample documents.",
+    "contents": "The ZIP includes a fact sheet, editable copy, a lead image, a silent film, seven screenshots, app icons and the logo.",
     "feature": "Download the lead image",
     "text": "Press copy",
-    "samples": "Sample documents",
     "about": "About Kavka",
     "body": "The first broadband bill includes a setup fee. The promotional rate ends in May, and the price goes up again in August. Kavka tracks each change separately. Enter the dates and amounts by hand or check suggestions against the original PDF or scan. The payment calendar shows upcoming charges, and reminders flag the last day to give notice. Kavka doesn’t pay bills or cancel subscriptions.",
     "facts": [
@@ -30,16 +29,10 @@
         "The library stays on the device by default. Private iCloud sync is optional. No bank connection or Kavka account is required."
       ]
     ],
-    "demoTitle": "One bill, three monthly rates",
-    "demo": "Open the fictional Polish invoice and add the annex. The first bill is 73.80 zł, but 24.60 zł is a one-time activation fee. The monthly rate starts at 49.20 zł, rises to 61.50 zł on May 1, 2027 and reaches 86.10 zł on August 1. The deadline for giving notice is January 1, 2028.",
-    "demoNote": "Import the Polish invoice and annex together. Kavka can read the terms on the device without Apple Intelligence. Check the suggested rates and dates against the originals. The English agreement covers the same example.",
-    "documents": [
-      "Invoice (Polish)",
-      "Annex (Polish)",
-      "Agreement (English)"
-    ],
+    "filmTitle": "What’s due next?",
+    "film": "A cinema subscription renews today. The film follows the next 30 days of bills, shows why a gym contract ending in April needs notice in March and closes with a year of projected payments.",
     "media": "Screenshots and video",
-    "video": "Download the iPhone walkthrough",
+    "video": "Download the film",
     "captions": {
       "iphone-library": "iPhone · Subscriptions",
       "iphone-contract": "iPhone · Contract review",
@@ -61,10 +54,9 @@
     "download": "Pobierz pakiet prasowy",
     "sheet": "Karta aplikacji",
     "contact": "Kontakt dla mediów",
-    "contents": "W pliku ZIP znajdziesz grafikę do artykułu, siedem zrzutów ekranu, film bez dźwięku, ikony, logo, kartę aplikacji, tekst do edycji i przykładowe dokumenty.",
+    "contents": "W pliku ZIP znajdziesz kartę aplikacji, tekst do edycji, grafikę do artykułu, film bez dźwięku, siedem zrzutów ekranu, ikony i logo.",
     "feature": "Pobierz grafikę do artykułu",
     "text": "Tekst dla mediów",
-    "samples": "Przykładowe dokumenty",
     "about": "O Kavce",
     "body": "Pierwsza faktura za internet obejmuje opłatę za aktywację. W maju kończy się promocja, a w sierpniu abonament znów drożeje. W Kavce każdą stawkę i datę jej zmiany można wpisać ręcznie albo sprawdzić, co aplikacja odczytała z pliku PDF lub skanu. Kalendarz pokazuje nadchodzące płatności, a przypomnienie pomaga zdążyć z wypowiedzeniem. Kavka nie opłaca rachunków ani nie anuluje subskrypcji.",
     "facts": [
@@ -85,16 +77,10 @@
         "Biblioteka domyślnie pozostaje na urządzeniu. Synchronizacja przez iCloud jest opcjonalna. Kavka nie wymaga osobnego konta ani połączenia z bankiem."
       ]
     ],
-    "demoTitle": "Jeden rachunek, trzy stawki abonamentu",
-    "demo": "Otwórz przykładową fakturę i dodaj aneks. Pierwszy rachunek wynosi 73,80 zł, ale 24,60 zł to jednorazowa opłata za aktywację. Abonament początkowo kosztuje 49,20 zł miesięcznie. Od 1 maja 2027 r. stawka rośnie do 61,50 zł, a od 1 sierpnia do 86,10 zł. Termin złożenia wypowiedzenia upływa 1 stycznia 2028 r.",
-    "demoNote": "Zaimportuj razem fakturę i aneks. Kavka odczytuje te warunki na urządzeniu, bez Apple Intelligence. Porównaj proponowane stawki i daty z oryginałami. Umowa po angielsku opisuje ten sam przykład.",
-    "documents": [
-      "Faktura (PL)",
-      "Aneks (PL)",
-      "Umowa (EN)"
-    ],
+    "filmTitle": "Za co zapłacisz wkrótce?",
+    "film": "Dziś odnawia się karnet do kina. Film pokazuje opłaty na najbliższe 30 dni i wyjaśnia, dlaczego umowę z siłownią trzeba wypowiedzieć w marcu, choć kończy się w kwietniu. Na koniec widać prognozę wydatków na rok.",
     "media": "Zrzuty ekranu i film",
-    "video": "Pobierz nagranie z iPhone’a",
+    "video": "Pobierz film",
     "captions": {
       "iphone-library": "iPhone · Subskrypcje",
       "iphone-contract": "iPhone · Warunki umowy",

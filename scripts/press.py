@@ -11,24 +11,31 @@ def package(lang, copy):
     page = 'https://getkavka.github.io/' + ('pl/' if lang == 'pl' else '') + 'press.html'
     text = [copy['name'], copy['summary'], copy['body'],
             *(f'{term}: {detail}' for term, detail in copy['facts']),
-            copy['demoTitle'], copy['demo'], copy['demoNote'], copy['credit'],
-            '\n'.join(f'{name}.png: {caption}' for name, caption in copy['captions'].items()),
+            copy['filmTitle'], copy['film'], copy['credit'],
             f"{copy['contact']}: me@justsomebody.dev", page]
     (PRESS / lang / 'kavka.txt').write_text('\n\n'.join(text) + '\n', encoding='utf-8')
+    pl = lang == 'pl'
+    root = f'Kavka-{lang.upper()}'
+    screens = 'Zrzuty ekranu' if pl else 'Screenshots'
+    art = 'Ikony i logo' if pl else 'Icons and logo'
+    names = {
+        'pdf': copy['sheet'],
+        'txt': copy['text'],
+        'png': 'Grafika do artykułu' if pl else 'Lead image',
+        'mp4': 'Film',
+    }
     with ZipFile(PRESS / f'kavka-{lang}.zip', 'w') as archive:
         # Stable metadata keeps identical releases byte-for-byte reproducible.
         def add(source, name):
-            archive.writestr(ZipInfo(name), source.read_bytes())
+            archive.writestr(ZipInfo(f'{root}/{name}'), source.read_bytes())
 
-        for ext in ('txt', 'pdf', 'mp4', 'png'):
-            add(PRESS / lang / f'kavka.{ext}', f'Kavka-{lang}.{ext}')
-        for name in copy['captions']:
-            add(PRESS / lang / f'{name}.png', f'screenshots/{name}.png')
-        for name in ('kavka-ios.png', 'kavka-mac.png'):
-            add(PRESS / name, f'art/{name}')
-        add(PRESS.parent / 'media/kavka.svg', 'art/kavka.svg')
-        for name in ('invoice-pl.pdf', 'annex-pl.pdf', 'contract-en.pdf'):
-            add(PRESS / name, f'demo/{name}')
+        for ext, label in names.items():
+            add(PRESS / lang / f'kavka.{ext}', f'Kavka - {label}.{ext}')
+        for i, (name, caption) in enumerate(copy['captions'].items(), 1):
+            add(PRESS / lang / f'{name}.png', f'{screens}/{i:02} {caption.replace(" · ", " - ")}.png')
+        for file, platform in (('kavka-ios.png', 'iOS'), ('kavka-mac.png', 'macOS')):
+            add(PRESS / file, f'{art}/Kavka - {platform}.png')
+        add(PRESS.parent / 'media/kavka.svg', f'{art}/Kavka - Logo.svg')
 
 
 for lang, copy in json.loads((ROOT / '.vitepress/theme/press.json').read_text(encoding='utf-8')).items():

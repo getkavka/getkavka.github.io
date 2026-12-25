@@ -1,6 +1,6 @@
 ---
 title: Dla mediów
-description: Pobierz materiały prasowe Kavki po polsku, ikony, zrzuty ekranu, film i kartę aplikacji. Wypróbuj import przykładowej faktury i aneksu.
+description: Pobierz polski pakiet prasowy Kavki z kartą aplikacji, tekstem do edycji, zrzutami ekranu, krótkim filmem, ikonami i logo.
 ---
 
 <script setup>
