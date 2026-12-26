@@ -1,7 +1,9 @@
+import press from './press.json'
+
 export const product = {
   en: {
     eyebrow: 'Subscription tracker',
-    headline: 'Know when your bills go up.',
+    headline: `${press.en.headline}.`,
     intro: 'See when a promotion ends, what you’ll pay next and how much notice you need to cancel. Kavka keeps those dates together, from streaming trials to broadband contracts.',
     download: 'View on the App Store',
     explore: 'Explore features',
@@ -37,8 +39,8 @@ export const product = {
   },
   pl: {
     eyebrow: 'Menedżer subskrypcji',
-    headline: 'Wiesz, kiedy zapłacisz więcej.',
-    intro: 'Sprawdź, kiedy kończy się promocja, ile wyniesie kolejna opłata i do kiedy możesz złożyć wypowiedzenie. W Kavce zapiszesz te daty zarówno dla subskrypcji filmów, jak i dla umowy na internet.',
+    headline: `${press.pl.headline}.`,
+    intro: 'Zobacz, kiedy kończy się promocja, ile wyniesie kolejna opłata i do kiedy możesz złożyć wypowiedzenie. W Kavce zapiszesz te daty zarówno dla subskrypcji filmów, jak i dla umowy na internet.',
     download: 'Zobacz w App Store',
     explore: 'Poznaj funkcje',
     faq: 'Zobacz pytania i odpowiedzi',

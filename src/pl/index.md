@@ -1,4 +1,4 @@
 ---
 title: Menedżer subskrypcji na urządzenia Apple
-description: Sprawdzaj terminy odnowień, zmiany cen i okresy wypowiedzenia. Prowadź prywatną listę subskrypcji w Kavce.
+description: Sprawdź, co się odnowi. Śledź zmiany cen i terminy wypowiedzenia, a listę subskrypcji przechowuj prywatnie w Kavce.
 ---

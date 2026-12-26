@@ -9,7 +9,7 @@ PRESS = ROOT / 'src/public/press'
 
 def package(lang, copy):
     page = 'https://getkavka.github.io/' + ('pl/' if lang == 'pl' else '') + 'press.html'
-    text = [copy['name'], copy['summary'], copy['body'],
+    text = [copy['name'], copy['headline'], copy['summary'], copy['body'],
             *(f'{term}: {detail}' for term, detail in copy['facts']),
             copy['filmTitle'], copy['film'], copy['credit'],
             f"{copy['contact']}: me@justsomebody.dev", page]

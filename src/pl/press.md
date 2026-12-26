@@ -1,6 +1,6 @@
 ---
 title: Dla mediów
-description: Pobierz polski pakiet prasowy Kavki z kartą aplikacji, tekstem do edycji, zrzutami ekranu, krótkim filmem, ikonami i logo.
+description: Sprawdź, co się odnowi. Pobierz polski pakiet prasowy Kavki z kartą aplikacji, tekstem do edycji, zrzutami ekranu, krótkim filmem, ikonami i logo.
 ---
 
 <script setup>

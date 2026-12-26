@@ -120,8 +120,8 @@ def end_card(lang):
     bird = Image.open(BytesIO(check_output(['rsvg-convert', '-w', '520', PUBLIC / 'media/kavka.svg'])))
     card.paste(bird, ((SIZE[0]-bird.width)//2, 330), bird)
     draw.text((1920, 1100), 'Kavka', font=ImageFont.truetype('Georgia Bold.ttf', 352), fill=INK, anchor='mm')
-    subtitle = 'Twoje subskrypcje i rachunki' if lang == 'pl' else 'Your subscriptions and recurring bills'
-    draw.text((1920, 1480), subtitle, font=ImageFont.truetype('Arial.ttf', 100), fill=INK, anchor='mm')
+    headline = 'Sprawdź, co się odnowi' if lang == 'pl' else 'Know what renews next'
+    draw.text((1920, 1480), headline, font=ImageFont.truetype('Arial.ttf', 100), fill=INK, anchor='mm')
     return card
 
 

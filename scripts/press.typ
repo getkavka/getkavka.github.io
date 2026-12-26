@@ -28,6 +28,8 @@
   #place(top + right, dx: 52pt, dy: 39pt, circle(radius: 133pt, fill: rgb("cfeae0")))
   #place(left + horizon, dx: 20pt, block(width: 263pt)[
     #set par(leading: 5.2pt)
+    #display(22pt, copy.headline)
+    #v(9pt)
     #text(size: 16pt, font: "Georgia", copy.summary)
   ])
   #place(top + right, dx: -105pt, dy: 13pt, box(radius: 10pt, clip: true, stroke: 2pt + ink,

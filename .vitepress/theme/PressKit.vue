@@ -17,6 +17,7 @@ const artwork = computed(() => [
     <header class="masthead split">
       <div>
         <h1>{{ copy.title }}</h1>
+        <p><strong>{{ copy.headline }}</strong></p>
         <p class="lead">{{ copy.summary }}</p>
         <a class="button" :href="`/press/kavka-${locale}.zip`" download>{{ copy.download }} · ZIP</a>
         <p class="meta">{{ copy.contents }}</p>

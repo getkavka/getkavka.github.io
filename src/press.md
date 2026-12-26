@@ -1,6 +1,6 @@
 ---
 title: Press kit
-description: Download Kavka’s English press kit with a one-page fact sheet, editable copy, screenshots, a short film, app icons and the logo.
+description: Know what renews next. Download Kavka’s English press kit with a fact sheet, editable copy, screenshots, a short film, app icons and the logo.
 ---
 
 <script setup>
